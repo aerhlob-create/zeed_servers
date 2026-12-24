@@ -1,8 +1,7 @@
 {
-  "min_version": "0.3.0",
+  "min_version": "0.5.3",
   "message": "",
   "servers": [
-    { "name": "Zeed #1 · EU", "address": "77.216.253.135", "port": 27015, "capacity": 50, "map": "Вайп раз в 6 дней · PVP" },
-   
+    { "name": "Zeed #1 · EU", "address": "77.216.253.135", "port": 27015, "capacity": 50, "map": "Вайп раз в 6 дней · PVP" }
   ]
 }
